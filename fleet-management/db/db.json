@@ -1,0 +1,404 @@
+{
+  "driverOptions": [
+    {
+      "id": "1",
+      "name": "Rajesh Kumar"
+    },
+    {
+      "id": "2",
+      "name": "Amit Singh"
+    }
+  ],
+  "driverColumns": [
+    {
+      "key": "name",
+      "header": "Driver Name",
+      "id": "2GiwTs2C_1o"
+    },
+    {
+      "key": "phone",
+      "header": "Phone",
+      "id": "aoqHrvJCIzw"
+    },
+    {
+      "key": "licenseNumber",
+      "header": "License Number",
+      "id": "ghPGC90WZno"
+    },
+    {
+      "key": "joiningDate",
+      "header": "Joining Date",
+      "id": "b3vqcOduuO0"
+    },
+    {
+      "key": "dailyWage",
+      "header": "Daily Wage",
+      "id": "f2wmLYx0heQ"
+    },
+    {
+      "key": "status",
+      "header": "Status",
+      "id": "Wkf-QeTimTY"
+    },
+    {
+      "key": "notes",
+      "header": "Notes",
+      "id": "HtwFO1GAPZQ"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "1",
+      "name": "Rajesh Kumar",
+      "phone": "9876543210",
+      "licenseNumber": "DL-0420210012345",
+      "joiningDate": "2022-04-15",
+      "dailyWage": 850,
+      "status": "Active",
+      "notes": "Experienced in long-distance routes"
+    },
+    {
+      "id": "2",
+      "name": "Amit Singh",
+      "phone": "9812345678",
+      "licenseNumber": "DL-0120220056789",
+      "joiningDate": "2023-01-10",
+      "dailyWage": 800,
+      "status": "Active",
+      "notes": "Prefers local routes"
+    },
+    {
+      "id": "3",
+      "name": "Suresh Yadav",
+      "phone": "9898765432",
+      "licenseNumber": "DL-0620200098765",
+      "joiningDate": "2021-08-22",
+      "dailyWage": 900,
+      "status": "Active",
+      "notes": "Heavy vehicle specialist"
+    },
+    {
+      "name": "Vikram Sharma",
+      "phone": "9765432109",
+      "licenseNumber": "DL-0320230043210",
+      "joiningDate": "2023-07-05",
+      "dailyWage": 750,
+      "status": "Active",
+      "notes": "Usually assigned to city deliveries",
+      "id": "4"
+    },
+    {
+      "id": "5",
+      "name": "Manoj Verma",
+      "phone": "9955667788",
+      "licenseNumber": "DL-0920190076543",
+      "joiningDate": "2020-11-18",
+      "dailyWage": 950,
+      "status": "Inactive",
+      "notes": "Currently not assigned to any vehicle"
+    },
+    {
+      "name": "John Doe 123",
+      "phone": "9876543210",
+      "licenseNumber": "DL-0420210012345",
+      "joiningDate": "2022-04-15",
+      "dailyWage": 850,
+      "status": "Active",
+      "notes": "Experienced driver",
+      "id": "snbLhvRT84Q"
+    }
+  ],
+  "vehicleOptions": [
+    {
+      "id": "1",
+      "registrationNumber": "DL01AB1234"
+    },
+    {
+      "id": "2",
+      "registrationNumber": "DL02CD1000"
+    }
+  ],
+  "vehicleColumns": [
+    {
+      "key": "id",
+      "header": "ID",
+      "id": "pmgyleNVzX4"
+    },
+    {
+      "key": "registrationNumber",
+      "header": "Registration Number",
+      "id": "1XWIvdj48n4"
+    },
+    {
+      "key": "vehicleType",
+      "header": "Vehicle Type",
+      "id": "LIBqlvhVbJ8"
+    },
+    {
+      "key": "make",
+      "header": "Make",
+      "id": "PAeuPWbZQOs"
+    },
+    {
+      "key": "model",
+      "header": "Model",
+      "id": "Nz1aP8yZzIA"
+    },
+    {
+      "key": "capacity",
+      "header": "Capacity (Tons)",
+      "id": "gPJ2at7HkX0"
+    },
+    {
+      "key": "purchaseDate",
+      "header": "Purchase Date",
+      "id": "dWZIopVNvvI"
+    },
+    {
+      "key": "status",
+      "header": "Status",
+      "id": "vaK6HW2SJhA"
+    },
+    {
+      "key": "notes",
+      "header": "Notes",
+      "id": "aukWN1l9F5U"
+    }
+  ],
+  "vehicles": [
+    {
+      "registrationNumber": "DL01AB1234",
+      "make": "Tata",
+      "capacity": 25,
+      "model": "Prima 4025",
+      "vehicleType": "TRUCK",
+      "purchaseDate": "2022-04-15",
+      "status": "ACTIVE",
+      "notes": "Test",
+      "id": "1",
+      "createdAt": "2026-08-14T14:39:57.159Z",
+      "updatedAt": "2026-08-14T14:39:57.159Z"
+    },
+    {
+      "registrationNumber": "DL02CD1000",
+      "make": "Ashok Leyland",
+      "capacity": 26,
+      "model": "AVTR 2620",
+      "vehicleType": "TRUCK",
+      "purchaseDate": "2023-02-10",
+      "status": "ACTIVE",
+      "notes": "Test",
+      "id": "2",
+      "createdAt": "2026-08-14T14:40:09.398Z",
+      "updatedAt": "2026-08-14T14:40:09.398Z"
+    },
+    {
+      "registrationNumber": "DL01AB8584",
+      "make": "Eicher",
+      "capacity": 25,
+      "model": "Prima 4580",
+      "vehicleType": "TRUCK",
+      "purchaseDate": "2022-04-15",
+      "status": "ACTIVE",
+      "notes": "Long-haul transport vehicle",
+      "id": "zEKdrIoraLc",
+      "createdAt": "2026-08-14T14:55:00.337Z",
+      "updatedAt": "2026-08-14T14:55:00.337Z"
+    },
+    {
+      "registrationNumber": "DL01AB8584",
+      "make": "Eicher",
+      "capacity": 25,
+      "model": "Prima 4580",
+      "vehicleType": "TRUCK",
+      "purchaseDate": "2022-04-15",
+      "status": "INACTIVE",
+      "notes": "Long-haul transport vehicle",
+      "id": "3E7ZnNi1Udk",
+      "createdAt": "2026-08-14T14:54:51.459Z",
+      "updatedAt": "2026-08-14T14:54:51.459Z"
+    }
+  ],
+  "clientOptions": [
+    {
+      "id": "1",
+      "name": "ABC Logistics"
+    },
+    {
+      "id": "2",
+      "name": "Metro Movers"
+    }
+  ],
+  "clientColumns": [
+    {
+      "key": "name",
+      "header": "Name",
+      "id": "xS40NL-ZfQ0"
+    },
+    {
+      "key": "phone",
+      "header": "Phone",
+      "id": "oQAIkVfqalA"
+    },
+    {
+      "key": "email",
+      "header": "Email",
+      "id": "hT8VMpylRio"
+    },
+    {
+      "key": "address",
+      "header": "Address",
+      "id": "HJH5Dycd8GI"
+    },
+    {
+      "key": "status",
+      "header": "Status",
+      "id": "e6xGRPcbees"
+    }
+  ],
+  "clients": [
+    {
+      "id": "1",
+      "name": "ABC Logistics",
+      "phone": "9876543210",
+      "email": "contact@abclogistics.com",
+      "address": "Connaught Place, New Delhi",
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "name": "Metro Movers",
+      "phone": "9811122233",
+      "email": "info@metromovers.in",
+      "address": "Sector 14, Gurgaon",
+      "status": "Active"
+    },
+    {
+      "id": "3",
+      "name": "Coastal Transport",
+      "phone": "9899988877",
+      "email": "sales@coastaltransport.com",
+      "address": "Marine Drive, Mumbai",
+      "status": "Pending"
+    },
+    {
+      "id": "4",
+      "name": "Inland Carriers",
+      "phone": "9777766655",
+      "email": "reach@inlandcarriers.co",
+      "address": "Bengaluru, Karnataka",
+      "status": "Inactive"
+    },
+    {
+      "id": "5",
+      "name": "Northern Freight",
+      "phone": "9665544332",
+      "email": "contact@northernfreight.com",
+      "address": "Chandni Chowk, Delhi",
+      "status": "Active"
+    },
+    {
+      "name": "John",
+      "phone": "9765432109",
+      "email": "john@email.com",
+      "address": "Test",
+      "status": "Active",
+      "id": "8qiYrH2izBw"
+    }
+  ],
+  "trips": [
+    {
+      "id": "t1",
+      "tripDate": "2026-08-15",
+      "vehicleId": 1,
+      "driverId": 1,
+      "clientId": 1,
+      "pickupLocation": "Delhi",
+      "destination": "Chandigarh",
+      "fare": 15000,
+      "distance": 250,
+      "expenses": [
+        {
+          "id": "e1",
+          "category": "FUEL",
+          "amount": 3000,
+          "description": "Diesel"
+        },
+        {
+          "id": "e2",
+          "category": "TOLL",
+          "amount": 800,
+          "description": "Highway toll"
+        }
+      ],
+      "totalExpenses": 3800,
+      "profit": 11200,
+      "status": "Completed"
+    },
+    {
+      "tripDate": "2026-08-15",
+      "vehicleId": "1",
+      "driverId": "2",
+      "clientId": "1",
+      "pickupLocation": "DC",
+      "destination": "CP",
+      "fare": 25000,
+      "distance": 40,
+      "status": "Planned",
+      "notes": "",
+      "expenses": [
+        {
+          "category": "FUEL",
+          "amount": 1000,
+          "description": "CNG"
+        },
+        {
+          "category": "DRIVER_WAGE",
+          "amount": 600,
+          "description": "Driver Wage"
+        },
+        {
+          "category": "TOLL",
+          "amount": 1000,
+          "description": "Toll"
+        },
+        {
+          "category": "LABOUR",
+          "amount": 500,
+          "description": "Labour"
+        }
+      ],
+      "totalExpenses": 3100,
+      "profit": 21900,
+      "id": "cP9sToBKTK4"
+    },
+    {
+      "tripDate": "2026-08-15",
+      "vehicleId": "1",
+      "driverId": "1",
+      "clientId": "2",
+      "pickupLocation": "ASD",
+      "destination": "REW",
+      "fare": 1000,
+      "distance": 5,
+      "status": "Completed",
+      "notes": "",
+      "expenses": [
+        {
+          "category": "WEAR_AND_TEAR",
+          "amount": 4000,
+          "description": "Damage"
+        },
+        {
+          "category": "FUEL",
+          "amount": 1000,
+          "description": "CNG"
+        }
+      ],
+      "totalExpenses": 5000,
+      "profit": -4000,
+      "id": "7C2MJa2OfCg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,17 @@
+# Brand Style Guide: Color Palette
+
+## Overview
+This document defines the official color palette for our project. The AI must strictly follow these hex codes whenever generating UI designs, CSS code, graphics, or image generation prompts.
+
+## Core Color Palette
+* **Deep Navy Blue (Primary):** `#034f84` (e.g., headers, main brand elements, primary buttons)
+* **Classic Blue (Secondary):** `#0077a5` (e.g., secondary buttons, links, active states)
+* **Teal (Accent Light):** `#009fac` (e.g., highlights, subheadings, accents)
+* **Teal Mint (Accent Bright):** `#00c39b` (e.g., call-to-action sections, success states)
+* **Soft Lime Green (Support):** `#8de280` (e.g., badges, alternative accents, charts)
+* **Pale Yellow (Highlight):** `#f9f871` (e.g., attention-grabbing elements, warnings, contrasting text backgrounds)
+
+## AI Instructions
+1. Always use these exact hex codes when writing frontend code (HTML, CSS, Tailwind, React).
+2. Use these color names and descriptions when generating text-to-image prompts.
+3. If a design requires gradient rules, blend sequentially from `#034f84` down to `#f9f871` for a smooth, natural transition.
