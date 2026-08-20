@@ -1,9 +1,8 @@
 import json
 from openai import OpenAI
 from dotenv import load_dotenv
-from app.ai.tools.vehicles_tools import ALL_VEHICLES_TOOL
+from app.ai.tools.vehicles_tools import ALL_VEHICLES_TOOL, SEARCH_VEHICLES_TOOL, VEHICLE_DETAILS_TOOL
 from app.ai.tools.profit_tools import MONTHLY_PROFIT_TOOL
-from app.ai.tools.profit import get_monthly_profit
 from app.ai.tools_registry import TOOL_FUNCTIONS
 
 load_dotenv()
@@ -15,27 +14,36 @@ MODEL = "gpt-4o-mini"
 tools = [
     ALL_VEHICLES_TOOL,
     MONTHLY_PROFIT_TOOL,
+    SEARCH_VEHICLES_TOOL,
+    VEHICLE_DETAILS_TOOL
 ]
 
-
 SYSTEM_INSTRUCTIONS = """
-You are FleetFlow AI, an assistant for a fleet management application.
+You are FleetFlow AI, an assistant for a fleet management system.
 
 You can answer questions about:
 
 - vehicles
-- fleet financial data
+- drivers
+- clients
+- trips
+- expenses
+- revenue
+- profit
 
-Use the available tools whenever the user asks for
-information that requires database data.
+Use the available tools whenever the answer requires
+data from the FleetFlow database.
 
 Never invent database information.
 
-Only use numbers returned by database tools.
+If the user asks for information that requires database
+data, always use the appropriate tool.
 
-Give answers in simple, clear language.
+Use Indian Rupees (₹) for monetary values.
 
-Use Indian Rupees (₹) when discussing money.
+If the user asks a question that cannot be answered
+using the available tools, clearly say that the information
+is not currently available.
 """
 def chat_with_ai(user_message: str) -> str:
     response = client.responses.create(
@@ -45,38 +53,37 @@ def chat_with_ai(user_message: str) -> str:
         tools=tools
     )
 
-    tool_outputs = []
+    while True:
+        tool_outputs = []
 
-    # Check whether the model requested any tool calls
-    for item in response.output:
+        # Check whether the model requested any tool calls
+        for item in response.output:
 
-        if item.type != "function_call":
-            continue
+            if item.type != "function_call":
+                continue
 
-        function = TOOL_FUNCTIONS.get(item.name)
+            function = TOOL_FUNCTIONS.get(item.name)
 
-        if not function:
-            raise ValueError(f"Unknown tool: {item.name}")
+            if not function:
+                raise ValueError(f"Unknown tool: {item.name}")
 
-        arguments = json.loads(item.arguments)
+            arguments = json.loads(item.arguments)
 
-        result = function(**arguments)
+            result = function(**arguments)
 
-        tool_outputs.append({
-            "type": "function_call_output",
-            "call_id": item.call_id,
-            "output": json.dumps(result)
-        })
+            tool_outputs.append({
+                "type": "function_call_output",
+                "call_id": item.call_id,
+                "output": json.dumps(result)
+            })
 
-    # No tool was called
-    if not tool_outputs:
-        return response.output_text
+        # AI has finished and does not need another tool
+        if not tool_outputs:
+            return response.output_text
 
-    # Send all tool results back to the model
-    response = client.responses.create(
-        model=MODEL,
-        previous_response_id=response.id,
-        input=tool_outputs
-    )
-
-    return response.output_text
+        # Give tool results back to AI
+        response = client.responses.create(
+            model=MODEL,
+            previous_response_id=response.id,
+            input=tool_outputs
+        )
