@@ -50,6 +50,9 @@ const UpdateClientPage = lazy(
 const TripsPage = lazy(() => import("./features/trips/pages/TripsPage"));
 const CreateTripPage = lazy(() => import("./features/trips/pages/CreateTrip"));
 
+
+const ChatPage = lazy(() => import("./features/chat/pages/ChatPage"));
+
 const router = createBrowserRouter([
   {
     path: "/",
@@ -172,6 +175,14 @@ const router = createBrowserRouter([
         element: (
           <Suspense fallback={<div>Loading...</div>}>
             <CreateTripPage />
+          </Suspense>
+        ),
+      },
+      {
+        path: "chat",
+        element: (
+          <Suspense fallback={<div>Loading...</div>}>
+            <ChatPage/>
           </Suspense>
         ),
       },

@@ -7,6 +7,7 @@ const Navbar = () => {
     { label: "Drivers", path: "/drivers" },
     { label: "Clients", path: "/clients" },
     { label: "Trips", path: "/trips" },
+    { label: "AI Chat", path: "/chat" },
   ];
 
   return (

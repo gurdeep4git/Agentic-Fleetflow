@@ -23,17 +23,23 @@ def _serialize_vehicle(vehicle: Vehicle) -> dict:
         "notes": vehicle.notes,
     }
 
+def get_all_vehicles():
 
-def get_all_vehicles() -> List[dict]:
     db = SessionLocal()
 
     try:
         vehicles = db.query(Vehicle).all()
-        return [_serialize_vehicle(vehicle) for vehicle in vehicles]
 
-    except SQLAlchemyError as e:
-        print(f"Error fetching vehicles: {e}")
-        raise
+        rows = [
+            _serialize_vehicle(vehicle)
+            for vehicle in vehicles
+        ]
+
+        return {
+            "title": "Vehicles",
+            "columns": list(rows[0].keys()) if rows else [],
+            "rows": rows
+        }
 
     finally:
         db.close()
@@ -91,7 +97,7 @@ def search_vehicles(
     finally:
         db.close()
 
-def get_vehicle_details(registration_number: str) -> dict[str, Any]:
+def get_vehicle_details(registration_number: str):
     try:
         db = SessionLocal()
         vehicle = (

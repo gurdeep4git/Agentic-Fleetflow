@@ -29,4 +29,5 @@ export const API_ENDPOINTS = {
     list: `${BASE_URL}/trips`,
     create: `${BASE_URL}/trips`,
   },
+  chat:`${BASE_URL}/chat`
 };
